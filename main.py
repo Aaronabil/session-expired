@@ -17,6 +17,7 @@ LINES = [
 # line 0 wins: it keeps the official notice's voice, then "along with
 # the forty minutes of unsaved work" names the real pain, and
 # "start over, braver" twists the knife in three words.
+# Re-checked 2026-12-10 before submission: still the strongest.
 BEST_INDEX = 0
 
 
