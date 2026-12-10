@@ -8,16 +8,16 @@ Deterministic: same line every run.
 import os
 
 LINES = [
-    "Your session has expired, along with the forty minutes of unsaved work you trusted us with; please log in again and start over, braver.",
-    "Session expired: for your security, we have logged you out and kept the one draft you actually needed; please log in again.",
-    "You've been signed out for inactivity, which is rich, coming from the page that froze for ten minutes; please log in again.",
+    "Your session expired for your security, taking the form you filled in twice with it; please log in and pretend the last hour was practice.",
+    "Session expired: we protected your account by deleting your progress, your patience, and one (1) unsaved paragraph; log in again.",
+    "You were logged out for inactivity by the same page that spent ten minutes loading; please log in again, slowly.",
 ]
 
 # Scoring (comic timing, originality, economy):
-# line 0 wins: it keeps the official notice's voice, then "along with
-# the forty minutes of unsaved work" names the real pain, and
-# "start over, braver" twists the knife in three words.
-# Re-checked 2026-12-10 before submission: still the strongest.
+# line 0 wins: official voice, the form filled in twice is the
+# specific pain, and "pretend the last hour was practice" lands
+# the insult politely, which is how these notices actually hurt.
+# Line 1 lists too much; line 2's joke is older. Line 0 stays.
 BEST_INDEX = 0
 
 
